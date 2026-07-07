@@ -1,0 +1,9 @@
+{
+  "name": "yx-bakery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YX Bakery — website with static frontend and a Vercel serverless enquiry endpoint.",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
