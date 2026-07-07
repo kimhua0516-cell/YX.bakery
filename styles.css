@@ -74,6 +74,24 @@ p { margin: 0; line-height: 1.6; }
 .process li:nth-child(4) { transition-delay: .24s; }
 
 /* =========================================================
+   Drop-in real photos — auto crop/cover, fades in when loaded,
+   falls back invisibly (removed via onerror) if the file is missing
+   ========================================================= */
+.photo-fill {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  z-index: 1;
+}
+.photo-fill.is-loaded { opacity: 1; }
+.hero-art .photo-fill { border-radius: 28px; box-shadow: var(--shadow-soft); }
+
+/* =========================================================
    Buttons
    ========================================================= */
 .btn {
@@ -270,6 +288,7 @@ p { margin: 0; line-height: 1.6; }
   z-index: 2;
   aspect-ratio: 1;
   width: 100%;
+  overflow: hidden;
 }
 .float-slow {
   animation: floaty 5s ease-in-out infinite;
@@ -429,6 +448,12 @@ p { margin: 0; line-height: 1.6; }
   /* REPLACE-WITH-PHOTO: swap this gradient for background-image: url(kitchen-photo.jpg) + background-size: cover */
   background: linear-gradient(120deg, var(--deepred), var(--burnt) 55%, var(--marigold));
   overflow: hidden;
+}
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(46,27,16,0.25), rgba(46,27,16,0.5));
 }
 .banner-inner { position: relative; z-index: 2; padding: 0 24px; color: var(--white); }
 .banner h2 {

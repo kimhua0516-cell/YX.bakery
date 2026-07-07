@@ -97,6 +97,10 @@
         <path d="M234 40 q6 -16 14 0 q6 16 -7 22 q-13 -6 -7 -22z" fill="#F08A1D" class="flame"/>
       </g>
     </svg>
+    <!-- DROP-IN PHOTO: put a file named hero-cake.jpg in /images and it auto-crops to fill this space,
+         covering the illustration above. Missing file = illustration stays visible, nothing breaks. -->
+    <img class="photo-fill" src="images/hero-cake.jpg" alt="YX Bakery signature cake"
+         loading="eager" onload="this.classList.add('is-loaded')" onerror="this.remove()">
   </div>
 
   <a href="#bestsellers" class="scroll-cue" aria-label="Scroll to Best Sellers">
@@ -118,6 +122,9 @@
       <div class="case-photo photo-caramel">
         <span class="badge badge-best">Best Seller</span>
         <svg viewBox="0 0 200 160" class="case-illustration"><ellipse cx="100" cy="130" rx="80" ry="14" fill="#00000022"/><rect x="40" y="80" width="120" height="55" rx="10" fill="#FFF3DC"/><path d="M40 80c0-10 6-16 20-16h80c14 0 20 6 20 16" fill="#E5680F"/><path d="M55 60c10-14 25 4 35-8 8-10 18 6 30-4 10-8 20 4 25 12" stroke="#7A3B08" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+        <!-- DROP-IN PHOTO: images/bestseller-caramel.jpg -->
+        <img class="photo-fill" src="images/bestseller-caramel.jpg" alt="Salted Caramel Burnt Cheesecake"
+             loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
       </div>
       <div class="case-body">
         <h3>Salted Caramel Burnt Cheesecake</h3>
@@ -130,6 +137,9 @@
       <div class="case-photo photo-pandan">
         <span class="badge badge-fav">Customer Favorite</span>
         <svg viewBox="0 0 200 160" class="case-illustration"><ellipse cx="100" cy="130" rx="80" ry="14" fill="#00000022"/><path d="M60 130c0-45 16-72 40-72s40 27 40 72z" fill="#FFF3DC"/><path d="M45 118h110v14a10 10 0 01-10 10h-90a10 10 0 01-10-10z" fill="#7A8F3D"/></svg>
+        <!-- DROP-IN PHOTO: images/bestseller-pandan.jpg -->
+        <img class="photo-fill" src="images/bestseller-pandan.jpg" alt="Gula Melaka Chiffon"
+             loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
       </div>
       <div class="case-body">
         <h3>Gula Melaka Chiffon</h3>
@@ -142,6 +152,9 @@
       <div class="case-photo photo-fig">
         <span class="badge badge-new">New</span>
         <svg viewBox="0 0 200 160" class="case-illustration"><ellipse cx="100" cy="130" rx="80" ry="14" fill="#00000022"/><rect x="45" y="60" width="110" height="70" rx="14" fill="#FFF3DC"/><rect x="45" y="60" width="110" height="26" rx="12" fill="#8E5B9F"/><circle cx="70" cy="100" r="10" fill="#6B3F69"/><circle cx="95" cy="108" r="8" fill="#6B3F69"/></svg>
+        <!-- DROP-IN PHOTO: images/bestseller-fig.jpg -->
+        <img class="photo-fill" src="images/bestseller-fig.jpg" alt="Earl Grey and Fig Layer Cake"
+             loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
       </div>
       <div class="case-body">
         <h3>Earl Grey &amp; Fig Layer Cake</h3>
@@ -154,6 +167,9 @@
       <div class="case-photo photo-choc">
         <span class="badge badge-best">Best Seller</span>
         <svg viewBox="0 0 200 160" class="case-illustration"><ellipse cx="100" cy="130" rx="80" ry="14" fill="#00000022"/><rect x="42" y="94" width="116" height="40" rx="8" fill="#3B2417"/><rect x="42" y="60" width="116" height="38" rx="8" fill="#5B2E14"/><path d="M42 98c20 8 96 8 116 0" stroke="#1F130A" stroke-width="3" fill="none"/></svg>
+        <!-- DROP-IN PHOTO: images/bestseller-choc.jpg -->
+        <img class="photo-fill" src="images/bestseller-choc.jpg" alt="Dark Chocolate Truffle Cake"
+             loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
       </div>
       <div class="case-body">
         <h3>Dark Chocolate Truffle Cake</h3>
@@ -167,7 +183,11 @@
 
 <!-- ============ VISUAL BANNER — full-bleed impact break ============ -->
 <section class="banner reveal">
-  <!-- REPLACE-WITH-PHOTO: swap the gradient in .banner (styles.css) for a wide real kitchen/bakery photo -->
+  <!-- DROP-IN PHOTO: put images/kitchen-banner.jpg (wide, e.g. 1920x900) here and it auto-crops to fill,
+       with a dark overlay added automatically so the text stays readable. -->
+  <img class="photo-fill" src="images/kitchen-banner.jpg" alt="Inside the YX Bakery kitchen"
+       loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+  <div class="banner-overlay" aria-hidden="true"></div>
   <div class="banner-inner">
     <p class="eyebrow eyebrow-light">In The Kitchen</p>
     <h2>Every cake, baked to order.<br>Nothing sits in a freezer.</h2>
