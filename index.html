@@ -7,7 +7,7 @@
 <meta name="description" content="YX Bakery — freshly baked cakes, custom celebration cakes, ice cream and bread in Klang, Selangor. Order online or visit us in store.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -36,18 +36,22 @@
       <span></span><span></span><span></span>
     </button>
   </div>
-  <div class="awning" aria-hidden="true"></div>
 </header>
 
-<!-- ============ HERO ============ -->
-<section class="hero">
+<!-- ============ HERO — full-bleed, vivid, big ============ -->
+<section class="hero" id="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+  </div>
+
   <div class="hero-inner">
-    <p class="eyebrow">Klang, Selangor · Baked fresh every morning</p>
-    <h1>Cakes worth <span>queuing</span> for.</h1>
+    <p class="eyebrow eyebrow-light">Klang, Selangor · Baked fresh every morning</p>
+    <h1>Cakes worth<br><span class="grad-text">queuing</span> for.</h1>
     <p class="hero-sub">YX Bakery bakes celebration cakes, custom designs, ice cream and bread from scratch — no shortcuts, no fillers, just butter, sugar and time.</p>
     <div class="hero-actions">
       <a href="#bestsellers" class="btn btn-primary">See Best Sellers</a>
-      <a href="#custom" class="btn btn-ghost">Design a Custom Cake</a>
+      <a href="#custom" class="btn btn-ghost btn-ghost-light">Design a Custom Cake</a>
     </div>
     <ul class="hero-stats">
       <li><strong>7+</strong><span>years baking</span></li>
@@ -55,30 +59,54 @@
       <li><strong>500+</strong><span>custom cakes made</span></li>
     </ul>
   </div>
+
   <div class="hero-art" aria-hidden="true">
-    <svg viewBox="0 0 420 420" width="100%" height="100%">
-      <circle cx="210" cy="210" r="200" fill="var(--peach)"/>
-      <g transform="translate(70,150)">
-        <ellipse cx="140" cy="190" rx="130" ry="22" fill="var(--burnt)"/>
-        <rect x="30" y="120" width="220" height="70" rx="10" fill="var(--marigold)"/>
-        <rect x="50" y="70" width="180" height="60" rx="10" fill="var(--cream)"/>
-        <rect x="70" y="30" width="140" height="50" rx="10" fill="var(--marigold)"/>
-        <circle cx="140" cy="20" r="10" fill="var(--burnt)"/>
-        <rect x="137" y="-6" width="6" height="20" fill="var(--espresso)"/>
-        <g fill="var(--burnt)" opacity="0.85">
-          <circle cx="70" cy="150" r="6"/><circle cx="95" cy="160" r="6"/><circle cx="120" cy="150" r="6"/>
-          <circle cx="160" cy="160" r="6"/><circle cx="190" cy="150" r="6"/><circle cx="215" cy="160" r="6"/>
+    <!-- REPLACE-WITH-PHOTO: swap this whole SVG for a large real cake photo — see README "Real photos" -->
+    <svg viewBox="0 0 480 480" width="100%" height="100%">
+      <defs>
+        <radialGradient id="glow" cx="50%" cy="45%" r="60%">
+          <stop offset="0%" stop-color="#FFE7B8"/>
+          <stop offset="100%" stop-color="#FFE7B8" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="tierTop" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#FFFFFF"/>
+          <stop offset="100%" stop-color="#FFE3BE"/>
+        </linearGradient>
+        <linearGradient id="tierMid" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#FFB74D"/>
+          <stop offset="100%" stop-color="#F08A1D"/>
+        </linearGradient>
+        <linearGradient id="tierBase" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#E5680F"/>
+          <stop offset="100%" stop-color="#C1440E"/>
+        </linearGradient>
+      </defs>
+      <circle cx="240" cy="230" r="220" fill="url(#glow)"/>
+      <g class="float-slow">
+        <ellipse cx="240" cy="368" rx="150" ry="24" fill="#00000018"/>
+        <rect x="90" y="270" width="300" height="90" rx="16" fill="url(#tierBase)"/>
+        <rect x="120" y="180" width="240" height="80" rx="16" fill="url(#tierMid)"/>
+        <rect x="150" y="100" width="180" height="70" rx="16" fill="url(#tierTop)"/>
+        <path d="M150 100 q90 -30 180 0 v14 q-90 -26 -180 0 z" fill="#FFF6EA"/>
+        <g fill="#C1440E">
+          <circle cx="170" cy="230" r="7"/><circle cx="200" cy="240" r="7"/><circle cx="230" cy="228" r="7"/>
+          <circle cx="260" cy="242" r="7"/><circle cx="290" cy="228" r="7"/><circle cx="320" cy="240" r="7"/>
         </g>
+        <circle cx="240" cy="86" r="12" fill="#C1440E"/>
+        <rect x="236" y="40" width="8" height="30" rx="4" fill="#3B2417"/>
+        <path d="M234 40 q6 -16 14 0 q6 16 -7 22 q-13 -6 -7 -22z" fill="#F08A1D" class="flame"/>
       </g>
     </svg>
   </div>
-</section>
 
-<div class="awning-strip" aria-hidden="true"></div>
+  <a href="#bestsellers" class="scroll-cue" aria-label="Scroll to Best Sellers">
+    <span></span>
+  </a>
+</section>
 
 <!-- ============ BEST SELLERS ============ -->
 <section class="section" id="bestsellers">
-  <div class="section-head">
+  <div class="section-head reveal">
     <p class="eyebrow">The Display Case</p>
     <h2>Best Sellers</h2>
     <p class="section-sub">What everyone orders twice. Refreshed weekly, gone by Sunday.</p>
@@ -86,44 +114,69 @@
 
   <div class="case-scroll">
 
-    <article class="case-card">
-      <span class="badge badge-best">Best Seller</span>
-      <div class="case-art"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="var(--peach)"/><rect x="24" y="60" width="72" height="34" rx="6" fill="var(--marigold)"/><rect x="30" y="42" width="60" height="24" rx="6" fill="var(--cream)"/><circle cx="60" cy="34" r="7" fill="var(--burnt)"/></svg></div>
-      <h3>Salted Caramel Burnt Cheesecake</h3>
-      <p>Torched top, molten caramel core, a whisper of sea salt.</p>
-      <div class="case-meta"><span>Whole 6" — RM 68</span><a href="#contact" class="link-arrow">Enquire →</a></div>
+    <article class="case-card reveal">
+      <div class="case-photo photo-caramel">
+        <span class="badge badge-best">Best Seller</span>
+        <svg viewBox="0 0 200 160" class="case-illustration"><ellipse cx="100" cy="130" rx="80" ry="14" fill="#00000022"/><rect x="40" y="80" width="120" height="55" rx="10" fill="#FFF3DC"/><path d="M40 80c0-10 6-16 20-16h80c14 0 20 6 20 16" fill="#E5680F"/><path d="M55 60c10-14 25 4 35-8 8-10 18 6 30-4 10-8 20 4 25 12" stroke="#7A3B08" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+      </div>
+      <div class="case-body">
+        <h3>Salted Caramel Burnt Cheesecake</h3>
+        <p>Torched top, molten caramel core, a whisper of sea salt.</p>
+        <div class="case-meta"><span>Whole 6" — RM 68</span><a href="#contact" class="link-arrow">Enquire →</a></div>
+      </div>
     </article>
 
-    <article class="case-card">
-      <span class="badge badge-fav">Customer Favorite</span>
-      <div class="case-art"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="var(--peach)"/><path d="M40 80c0-25 9-40 20-40s20 15 20 40" fill="var(--burnt)"/><rect x="34" y="78" width="52" height="14" rx="4" fill="var(--cream)"/></svg></div>
-      <h3>Gula Melaka Chiffon</h3>
-      <p>Pandan-scented sponge, palm sugar glaze, toasted coconut.</p>
-      <div class="case-meta"><span>Whole — RM 45</span><a href="#contact" class="link-arrow">Enquire →</a></div>
+    <article class="case-card reveal">
+      <div class="case-photo photo-pandan">
+        <span class="badge badge-fav">Customer Favorite</span>
+        <svg viewBox="0 0 200 160" class="case-illustration"><ellipse cx="100" cy="130" rx="80" ry="14" fill="#00000022"/><path d="M60 130c0-45 16-72 40-72s40 27 40 72z" fill="#FFF3DC"/><path d="M45 118h110v14a10 10 0 01-10 10h-90a10 10 0 01-10-10z" fill="#7A8F3D"/></svg>
+      </div>
+      <div class="case-body">
+        <h3>Gula Melaka Chiffon</h3>
+        <p>Pandan-scented sponge, palm sugar glaze, toasted coconut.</p>
+        <div class="case-meta"><span>Whole — RM 45</span><a href="#contact" class="link-arrow">Enquire →</a></div>
+      </div>
     </article>
 
-    <article class="case-card">
-      <span class="badge badge-new">New</span>
-      <div class="case-art"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="var(--peach)"/><rect x="30" y="50" width="60" height="40" rx="8" fill="var(--cream)"/><rect x="30" y="50" width="60" height="14" rx="6" fill="var(--marigold)"/></svg></div>
-      <h3>Earl Grey & Fig Layer Cake</h3>
-      <p>Tea-infused sponge, mascarpone cream, roasted fig compote.</p>
-      <div class="case-meta"><span>Whole 6" — RM 72</span><a href="#contact" class="link-arrow">Enquire →</a></div>
+    <article class="case-card reveal">
+      <div class="case-photo photo-fig">
+        <span class="badge badge-new">New</span>
+        <svg viewBox="0 0 200 160" class="case-illustration"><ellipse cx="100" cy="130" rx="80" ry="14" fill="#00000022"/><rect x="45" y="60" width="110" height="70" rx="14" fill="#FFF3DC"/><rect x="45" y="60" width="110" height="26" rx="12" fill="#8E5B9F"/><circle cx="70" cy="100" r="10" fill="#6B3F69"/><circle cx="95" cy="108" r="8" fill="#6B3F69"/></svg>
+      </div>
+      <div class="case-body">
+        <h3>Earl Grey &amp; Fig Layer Cake</h3>
+        <p>Tea-infused sponge, mascarpone cream, roasted fig compote.</p>
+        <div class="case-meta"><span>Whole 6" — RM 72</span><a href="#contact" class="link-arrow">Enquire →</a></div>
+      </div>
     </article>
 
-    <article class="case-card">
-      <span class="badge badge-best">Best Seller</span>
-      <div class="case-art"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="var(--peach)"/><rect x="26" y="66" width="68" height="26" rx="6" fill="var(--espresso)"/><rect x="26" y="46" width="68" height="24" rx="6" fill="var(--burnt)"/></svg></div>
-      <h3>Dark Chocolate Truffle Cake</h3>
-      <p>70% valrhona ganache, four layers, zero mercy.</p>
-      <div class="case-meta"><span>Whole 6" — RM 75</span><a href="#contact" class="link-arrow">Enquire →</a></div>
+    <article class="case-card reveal">
+      <div class="case-photo photo-choc">
+        <span class="badge badge-best">Best Seller</span>
+        <svg viewBox="0 0 200 160" class="case-illustration"><ellipse cx="100" cy="130" rx="80" ry="14" fill="#00000022"/><rect x="42" y="94" width="116" height="40" rx="8" fill="#3B2417"/><rect x="42" y="60" width="116" height="38" rx="8" fill="#5B2E14"/><path d="M42 98c20 8 96 8 116 0" stroke="#1F130A" stroke-width="3" fill="none"/></svg>
+      </div>
+      <div class="case-body">
+        <h3>Dark Chocolate Truffle Cake</h3>
+        <p>70% valrhona ganache, four layers, zero mercy.</p>
+        <div class="case-meta"><span>Whole 6" — RM 75</span><a href="#contact" class="link-arrow">Enquire →</a></div>
+      </div>
     </article>
 
   </div>
 </section>
 
+<!-- ============ VISUAL BANNER — full-bleed impact break ============ -->
+<section class="banner reveal">
+  <!-- REPLACE-WITH-PHOTO: swap the gradient in .banner (styles.css) for a wide real kitchen/bakery photo -->
+  <div class="banner-inner">
+    <p class="eyebrow eyebrow-light">In The Kitchen</p>
+    <h2>Every cake, baked to order.<br>Nothing sits in a freezer.</h2>
+  </div>
+</section>
+
 <!-- ============ MENU ============ -->
 <section class="section section-alt" id="menu">
-  <div class="section-head">
+  <div class="section-head reveal">
     <p class="eyebrow">Everything We Bake</p>
     <h2>Our Menu</h2>
     <p class="section-sub">Four counters, one kitchen. Pick a category.</p>
@@ -138,118 +191,68 @@
 
   <div class="tab-panel is-active" id="cakes" role="tabpanel">
     <div class="menu-grid">
-      <div class="menu-item">
-        <div class="menu-icon">🍰</div>
-        <div><h4>Red Velvet Classic</h4><p>Cream cheese frosting, cocoa crumb.</p><span>RM 55</span></div>
-      </div>
-      <div class="menu-item">
-        <div class="menu-icon">🍰</div>
-        <div><h4>Matcha Azuki Roll</h4><p>Uji matcha sponge, red bean cream.</p><span>RM 38</span></div>
-      </div>
-      <div class="menu-item">
-        <div class="menu-icon">🍰</div>
-        <div><h4>Lemon Yuzu Tart</h4><p>Buttery shell, torched meringue peaks.</p><span>RM 32 (6")</span></div>
-      </div>
-      <div class="menu-item">
-        <div class="menu-icon">🍰</div>
-        <div><h4>Tiramisu Cup</h4><p>Espresso-soaked ladyfingers, mascarpone.</p><span>RM 14</span></div>
-      </div>
+      <div class="menu-item"><div class="menu-icon icon-cake">🍰</div><div><h4>Red Velvet Classic</h4><p>Cream cheese frosting, cocoa crumb.</p><span>RM 55</span></div></div>
+      <div class="menu-item"><div class="menu-icon icon-cake">🍰</div><div><h4>Matcha Azuki Roll</h4><p>Uji matcha sponge, red bean cream.</p><span>RM 38</span></div></div>
+      <div class="menu-item"><div class="menu-icon icon-cake">🍰</div><div><h4>Lemon Yuzu Tart</h4><p>Buttery shell, torched meringue peaks.</p><span>RM 32 (6")</span></div></div>
+      <div class="menu-item"><div class="menu-icon icon-cake">🍰</div><div><h4>Tiramisu Cup</h4><p>Espresso-soaked ladyfingers, mascarpone.</p><span>RM 14</span></div></div>
     </div>
   </div>
 
   <div class="tab-panel" id="custom-tab" role="tabpanel">
     <div class="menu-grid">
-      <div class="menu-item">
-        <div class="menu-icon">🎂</div>
-        <div><h4>Birthday & Kids Themes</h4><p>Character toppers, edible print, sculpted fondant.</p><span>From RM 95</span></div>
-      </div>
-      <div class="menu-item">
-        <div class="menu-icon">🎂</div>
-        <div><h4>Wedding & Engagement Tiers</h4><p>2–4 tier, floral piping or minimalist finish.</p><span>From RM 320</span></div>
-      </div>
-      <div class="menu-item">
-        <div class="menu-icon">🎂</div>
-        <div><h4>Corporate & Logo Cakes</h4><p>Brand colours, logo print, bulk order friendly.</p><span>From RM 120</span></div>
-      </div>
-      <div class="menu-item">
-        <div class="menu-icon">🎂</div>
-        <div><h4>Photo & Message Cakes</h4><p>Same-week turnaround on request.</p><span>From RM 80</span></div>
-      </div>
+      <div class="menu-item"><div class="menu-icon icon-custom">🎂</div><div><h4>Birthday &amp; Kids Themes</h4><p>Character toppers, edible print, sculpted fondant.</p><span>From RM 95</span></div></div>
+      <div class="menu-item"><div class="menu-icon icon-custom">🎂</div><div><h4>Wedding &amp; Engagement Tiers</h4><p>2–4 tier, floral piping or minimalist finish.</p><span>From RM 320</span></div></div>
+      <div class="menu-item"><div class="menu-icon icon-custom">🎂</div><div><h4>Corporate &amp; Logo Cakes</h4><p>Brand colours, logo print, bulk order friendly.</p><span>From RM 120</span></div></div>
+      <div class="menu-item"><div class="menu-icon icon-custom">🎂</div><div><h4>Photo &amp; Message Cakes</h4><p>Same-week turnaround on request.</p><span>From RM 80</span></div></div>
     </div>
     <p class="menu-note">Jump to <a href="#custom">Custom Cakes</a> below to see how ordering works.</p>
   </div>
 
   <div class="tab-panel" id="icecream" role="tabpanel">
     <div class="menu-grid">
-      <div class="menu-item">
-        <div class="menu-icon">🍦</div>
-        <div><h4>Gula Melaka Coconut</h4><p>Churned in-house, no stabilisers.</p><span>RM 9 / scoop</span></div>
-      </div>
-      <div class="menu-item">
-        <div class="menu-icon">🍦</div>
-        <div><h4>Roasted Pistachio</h4><p>Toasted nuts, folded not blended.</p><span>RM 11 / scoop</span></div>
-      </div>
-      <div class="menu-item">
-        <div class="menu-icon">🍦</div>
-        <div><h4>Salted Egg Yolk Sorbet</h4><p>Savoury-sweet, a store favourite.</p><span>RM 12 / scoop</span></div>
-      </div>
-      <div class="menu-item">
-        <div class="menu-icon">🍦</div>
-        <div><h4>Sour Plum Sherbet</h4><p>Dairy-free, tart and bright.</p><span>RM 9 / scoop</span></div>
-      </div>
+      <div class="menu-item"><div class="menu-icon icon-ice">🍦</div><div><h4>Gula Melaka Coconut</h4><p>Churned in-house, no stabilisers.</p><span>RM 9 / scoop</span></div></div>
+      <div class="menu-item"><div class="menu-icon icon-ice">🍦</div><div><h4>Roasted Pistachio</h4><p>Toasted nuts, folded not blended.</p><span>RM 11 / scoop</span></div></div>
+      <div class="menu-item"><div class="menu-icon icon-ice">🍦</div><div><h4>Salted Egg Yolk Sorbet</h4><p>Savoury-sweet, a store favourite.</p><span>RM 12 / scoop</span></div></div>
+      <div class="menu-item"><div class="menu-icon icon-ice">🍦</div><div><h4>Sour Plum Sherbet</h4><p>Dairy-free, tart and bright.</p><span>RM 9 / scoop</span></div></div>
     </div>
   </div>
 
   <div class="tab-panel" id="bread" role="tabpanel">
     <div class="menu-grid">
-      <div class="menu-item">
-        <div class="menu-icon">🍞</div>
-        <div><h4>Hokkaido Milk Loaf</h4><p>Tangzhong method, pillow-soft.</p><span>RM 9.50</span></div>
-      </div>
-      <div class="menu-item">
-        <div class="menu-icon">🍞</div>
-        <div><h4>Charcoal Sourdough</h4><p>24-hour ferment, crackling crust.</p><span>RM 13</span></div>
-      </div>
-      <div class="menu-item">
-        <div class="menu-icon">🍞</div>
-        <div><h4>Kaya Butter Bun</h4><p>Housemade kaya, cold butter slab.</p><span>RM 5.50</span></div>
-      </div>
-      <div class="menu-item">
-        <div class="menu-icon">🍞</div>
-        <div><h4>Garlic Cheese Baguette</h4><p>Roasted garlic butter, mozzarella crust.</p><span>RM 12</span></div>
-      </div>
+      <div class="menu-item"><div class="menu-icon icon-bread">🍞</div><div><h4>Hokkaido Milk Loaf</h4><p>Tangzhong method, pillow-soft.</p><span>RM 9.50</span></div></div>
+      <div class="menu-item"><div class="menu-icon icon-bread">🍞</div><div><h4>Charcoal Sourdough</h4><p>24-hour ferment, crackling crust.</p><span>RM 13</span></div></div>
+      <div class="menu-item"><div class="menu-icon icon-bread">🍞</div><div><h4>Kaya Butter Bun</h4><p>Housemade kaya, cold butter slab.</p><span>RM 5.50</span></div></div>
+      <div class="menu-item"><div class="menu-icon icon-bread">🍞</div><div><h4>Garlic Cheese Baguette</h4><p>Roasted garlic butter, mozzarella crust.</p><span>RM 12</span></div></div>
     </div>
   </div>
 </section>
 
 <!-- ============ CUSTOM CAKE PROCESS ============ -->
 <section class="section" id="custom">
-  <div class="section-head">
+  <div class="section-head reveal">
     <p class="eyebrow">Made To Order</p>
     <h2>How Custom Cakes Work</h2>
     <p class="section-sub">Four steps from idea to pickup. Minimum 3 days' notice, 7 days for tiered cakes.</p>
   </div>
   <ol class="process">
-    <li><span class="process-num">1</span><h4>Tell us the occasion</h4><p>Birthday, wedding, corporate — share a date and headcount.</p></li>
-    <li><span class="process-num">2</span><h4>Pick flavour &amp; size</h4><p>Choose from our menu or ask for a custom flavour combination.</p></li>
-    <li><span class="process-num">3</span><h4>Share your design</h4><p>Send reference photos, colours, or a theme. We'll sketch it back to you.</p></li>
-    <li><span class="process-num">4</span><h4>Confirm &amp; collect</h4><p>50% deposit confirms the slot. Collect in-store or add delivery.</p></li>
+    <li class="reveal"><span class="process-num">1</span><h4>Tell us the occasion</h4><p>Birthday, wedding, corporate — share a date and headcount.</p></li>
+    <li class="reveal"><span class="process-num">2</span><h4>Pick flavour &amp; size</h4><p>Choose from our menu or ask for a custom flavour combination.</p></li>
+    <li class="reveal"><span class="process-num">3</span><h4>Share your design</h4><p>Send reference photos, colours, or a theme. We'll sketch it back to you.</p></li>
+    <li class="reveal"><span class="process-num">4</span><h4>Confirm &amp; collect</h4><p>50% deposit confirms the slot. Collect in-store or add delivery.</p></li>
   </ol>
-  <div class="process-cta">
+  <div class="process-cta reveal">
     <a href="#contact" class="btn btn-primary">Start a Custom Order</a>
   </div>
 </section>
 
-<div class="awning-strip" aria-hidden="true"></div>
-
 <!-- ============ LOCATION ============ -->
 <section class="section section-alt" id="location">
-  <div class="section-head">
+  <div class="section-head reveal">
     <p class="eyebrow">Come Say Hi</p>
     <h2>Visit YX Bakery</h2>
   </div>
   <div class="location-grid">
-    <div class="location-info">
+    <div class="location-info reveal">
       <div class="info-row">
         <span class="info-icon" aria-hidden="true">📍</span>
         <div><h4>Address</h4><p>12, Jalan Batu Nilam 16,<br>Bandar Bukit Tinggi,<br>41200 Klang, Selangor, Malaysia</p></div>
@@ -264,7 +267,7 @@
       </div>
       <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=Bandar+Bukit+Tinggi+Klang+Selangor" target="_blank" rel="noopener">Get Directions</a>
     </div>
-    <div class="location-map">
+    <div class="location-map reveal">
       <iframe
         title="YX Bakery location on Google Maps"
         src="https://www.google.com/maps?q=Bandar+Bukit+Tinggi,+Klang,+Selangor,+Malaysia&output=embed"
@@ -276,13 +279,13 @@
 
 <!-- ============ CONTACT / ENQUIRY ============ -->
 <section class="section" id="contact">
-  <div class="section-head">
+  <div class="section-head reveal">
     <p class="eyebrow">Official Enquiry</p>
     <h2>Ask Us About a Cake</h2>
     <p class="section-sub">Custom order, bulk order, or just a question — send it here and we'll reply within a day.</p>
   </div>
 
-  <form class="enquiry-form" id="enquiry-form" novalidate>
+  <form class="enquiry-form reveal" id="enquiry-form" novalidate>
     <div class="form-row">
       <label for="name">Full name</label>
       <input type="text" id="name" name="name" required autocomplete="name">
